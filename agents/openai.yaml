@@ -1,0 +1,4 @@
+interface:
+  display_name: "昇腾热点算子效率核算 V2"
+  short_description: "分析 Prefill 与 Decode 热点、跨卡等待、MBU、MFU 和通信带宽"
+  default_prompt: "使用 $ascend-operator-efficiency-analysis 分析算子的有效工作量、理论耗时和适用效率指标，并核对证据与测量口径。"

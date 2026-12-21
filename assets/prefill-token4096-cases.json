@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "id": "mega",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "mega"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 865.0752,
+        "cube_path": "MXFP8 x FP4 as FP8",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 1700,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "union",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "union"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 432.5376,
+        "cube_path": "BF16",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 2800,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "qli",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "qli",
+        "prefix_tokens": 122880
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 865.0752,
+        "cube_path": "FP8",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 1600,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "moe_tgr",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "moe_tgr"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 432.5376,
+        "cube_path": "BF16",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 310,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "gdn_tgr",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "gdn_tgr"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 432.5376,
+        "cube_path": "BF16",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 315,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "chunk32",
+      "kind": "prefill",
+      "engine": "mixed",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "chunk32"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 432.5376,
+        "cube_path": "BF16",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 240,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "mxmm",
+      "kind": "prefill",
+      "engine": "cube",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "mxmm"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 865.0752,
+        "cube_path": "FP8",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 210,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "bfmm",
+      "kind": "prefill",
+      "engine": "cube",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "bfmm"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only",
+        "cube_TFLOPS": 432.5376,
+        "cube_path": "BF16",
+        "cube_evidence": "Example only, replace with matched dense peak"
+      },
+      "duration_us": 160,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "conv",
+      "kind": "prefill",
+      "engine": "vector",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "conv"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only"
+      },
+      "duration_us": 125,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    },
+    {
+      "id": "rs",
+      "kind": "prefill",
+      "engine": "communication",
+      "params": {
+        "signature": "qwen-c8-tp2-dp2-ep4-balanced-v2",
+        "tokens": 4096,
+        "role": "rs"
+      },
+      "evidence": "Synthetic fixture only",
+      "hardware": {
+        "peak_status": "conditional",
+        "hbm_GBps": 1400,
+        "hbm_evidence": "Illustrative only"
+      },
+      "duration_us": 85,
+      "measurement": {
+        "scope": "complete_device_operation",
+        "statistic": "P50",
+        "protocol": "Synthetic arithmetic example"
+      }
+    }
+  ]
+}

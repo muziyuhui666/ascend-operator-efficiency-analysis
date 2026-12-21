@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+staging/
+out/
+*.csv
+*.xlsx
+*.zip
+*.tgz
+*.log
+.env*
+PROF_*/
